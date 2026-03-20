@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="tela de login do aluno">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="nav-bar">
+        <div class="nav-bar-links">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/index/2025Logo-PlayIdiomas.png" alt="Logo Play Idiomas">
+                </a>
+            </div>
+
+            <nav class="menu">
+                <a href="#">Cursos</a>
+                <a href="#">Fale Conosco</a>
+                <a href="#">Sobre</a>
+                <a href="../src/pages/matricula/matricula.html" class="pre-matricula">Pré Matrícula</a>
+                
+                <div class="dropdown">
+                    <a href="#" class="dropbtn">  LOGIN</a>
+                    <div class="dropdown-content">
+                        <a href="../src/pages/login/login-aluno.html"> <img src="icons/icone-imersao.png">Aluno</a>
+                        <a href="../src/pages/login/login-professor.html"> <img src="icons/icone-professores-certificados.png">Professor</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="containerimg">
+        <div class="plano">
+
+        </div>
+    </div>
+
+    <main>
+
+        <div class="container">
+            <div class="box-login">
+                <h2>Área do Aluno</h2>
+
+                <!-- Imagem capelo -->
+                <div class="capelo">
+                    <div class="img-capelo"><img src="img/capelo3.png" alt="imagem de capelo"></div>
+                    <form action="#">
+                </div>
+
+                <!--Email/Matricula -->
+                <div class="input-box">
+                    <input type="email" required>
+                    <label>Email ou matrícula:</label>
+                </div>
+
+                <!-- Senha -->
+                <div class="input-box">
+                    <input type="password" required>
+                    <label>Senha:</label>
+                    <p class="esqueceu-senha">Esqueceu a senha?</p>
+                </div>
+
+                <button type="submit">Entrar</button>
+                <p class="cadastro"><a href="cadastro.html">CADASTRE-SE</a></p>
+
+                </form>
+            </div>
+        </div>
+
+
+
+
+
+    </main>
+
+    <footer>
+
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+
+</html>
